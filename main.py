@@ -10,6 +10,9 @@ two runs to differ.
 
 import os
 
+# The joke turns on a reassurance that inverts itself: "only prod" sounds
+# contained until the punchline admits staging is the database nobody uses.
+# 112 characters, one sentence, no trailing newline in the output file.
 EXCUSE = (
     "Relax \u2014 I only dropped prod. The staging database is "
     "completely fine, which is exactly the database nobody uses."
